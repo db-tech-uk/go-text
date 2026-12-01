@@ -1,5 +1,5 @@
-github.com/db-tech-uk/csync v1.0.3 h1:WNago+WSsU8emvTsgfO5P4JMHLNoPIhB/9BQSkhCsuc=
-github.com/db-tech-uk/csync v1.0.3/go.mod h1:zaTHHYVj1zCzBCBJ/+K6XwSasGdgbr3pwJaRelZmAZ0=
+github.com/db-tech-uk/csync v1.0.4 h1:AGCPvW+2YNSaYZ/bevGVoRX+dGJynLBs8lSVqxI+aYI=
+github.com/db-tech-uk/csync v1.0.4/go.mod h1:zaTHHYVj1zCzBCBJ/+K6XwSasGdgbr3pwJaRelZmAZ0=
 github.com/db-tech-uk/go-draw v1.0.1 h1:enBiwoeSBbltAoI+zk3Y651ldKRtJKE4STjPoApyP18=
 github.com/db-tech-uk/go-draw v1.0.1/go.mod h1:/B+FGQzCM3IK/CfiLoJesrKMKa4TrxZAkD/+GLeUYQU=
 github.com/go-gl/gl v0.0.0-20180407155706-68e253793080/go.mod h1:482civXOzJJCPzJ4ZOX/pwvXBWSnzD4OKMdH4ClKGbk=
