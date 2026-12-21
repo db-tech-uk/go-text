@@ -25,8 +25,8 @@ func DrawGlyphOutlines(gc *draw2dimg.GraphicContext, label string, lineCoords []
 		return x, y
 	}
 
-	if len(letterpositions) >= len(label) {
-		for i, r := range label {
+	if len(letterpositions) >= len([]rune(label)) {
+		for i, r := range []rune(label) {
 			x := letterpositions[i].X
 			y := letterpositions[i].Y
 
